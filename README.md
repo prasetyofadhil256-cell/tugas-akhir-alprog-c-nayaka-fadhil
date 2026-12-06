@@ -1,6 +1,6 @@
 # Sistem Manajemen Absensi Mahasiswa
 
-Nama: Nayaka Fadhil Prasetyo\n
+Nama: Nayaka Fadhil Prasetyo
 Kelas: 1B
 
 ## Ringkasan Masalah
