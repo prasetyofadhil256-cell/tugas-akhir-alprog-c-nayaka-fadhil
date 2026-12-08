@@ -175,7 +175,8 @@ int main(){
    printf ("5. Cari mahasiswa\n");
    printf ("6. Urutkan Mahasiswa berdasarkan NIM\n");
    printf ("7. Keluar\n");
-   scanf ("Masukkan pilihan: %d", &pilihan);
+   printf ("Masukkan pilihan: ");
+   scanf ("%d", &pilihan);
    
    switch (pilihan){
    case 1: 
@@ -207,6 +208,7 @@ int main(){
            
    default:
            printf("Masukkan tidak valid\n");
+           break;
    }
    } 
    while (pilihan!= 7);
