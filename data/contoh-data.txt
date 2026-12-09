@@ -1,1 +1,26 @@
-Nama: ; NIM: ; Umur: ;
+Contoh Data yang sudah tercantum dalam kode:
+Nama: Ahmad; NIM: 106; Umur: 19;
+Nama: Budi; NIM: 104; Umur: 20;
+Nama: Citra; NIM: 108; Umur: 18;
+Nama: Dimas; NIM: 103; Umur: 19;
+Nama: Eka; NIM: 105; Umur: 20;
+
+Contoh Data yang dapat diinput kedalam kode:
+Nama: Fandra; NIM: 116; Umur: 18;
+Nama: Ginan; NIM: 122; Umur: 19;
+Nama: Olga; NIM: 123; Umur: 18;
+Nama: Deryl; NIM: 148; Umur: 20;
+Nama: Farhan; NIM: 110; Umur: 19;
+Nama: Ahmad; NIM: 106; Umur: 19;
+Nama: Ahmad; NIM: 106; Umur: 19;
+Nama: Ahmad; NIM: 106; Umur: 19;
+Nama: Ahmad; NIM: 106; Umur: 19;
+Nama: Ahmad; NIM: 106; Umur: 19;
+Nama: Ahmad; NIM: 106; Umur: 19;
+Nama: Ahmad; NIM: 106; Umur: 19;
+Nama: Ahmad; NIM: 106; Umur: 19;
+Nama: Ahmad; NIM: 106; Umur: 19;
+Nama: Ahmad; NIM: 106; Umur: 19;
+
+
+   

@@ -30,14 +30,23 @@ Program Sistem Manajemen Absensi Mahasiswa yang berbasis terminal C ini dapat di
 * **Sorting ('src/main.c - di dalam 'void urutkanSiswa(struct Siswa siswa[], char absensi[][10], int jumlah)'):** Dalam void tersebut, terdapat 2 sorting yang menggunakan metode Bubble Sort. Sorting pertama yaitu mengurutkan mahasiswa berdasarkan NIM yang menggunakan variabel 'j' sebagai alat perbandingan data NIM yang berdekatan. Lalu sorting yang kedua yaitu mengurutkan data kehadiran dan menggunakan variabel 'k' sebagai alat perbandingan pada saat pertukaran posisi data NIM mahasiswa agar riwayat data kehadiran sesuai dengan data mahasiswa yang telah diurutkan. Sorting tersebut dilakukan di balik layar sehingga harus memilih menu 'Tampilkan mahasiswa' untuk melihat hasil sorting tersebut.
 * **Searching ('src/main.c - di dalam 'void cariSiswa(struct Siswa siswa[], int jumlah)'):** Mencari dan menampilkan data mahasiswa dengan menggunakan data NIM sebagai acuan searching. Searching tersebut menggunakan metode Linear Searching yang dimana setiap data NIM akan dibandingkan satu persatu sampai data yang dicari sama dengan data yang sesuai. 
 
-## Compiler / Lingkungsn Pengujian
+## Compiler / Lingkungan Pengujian
 * **Sistem Operasi:** Windows 11 (64-bit)
-* **Compiler:** 
+* **Compiler:** GCC (MinGW-w64 / MSYS2 UCRT64)
 * **Code Editor/ IDE:** Visual Studio Code
 
 ## Perintah Kompilasi
+Buka terminal pada folder utama proyek, lalu masukkan perintah ini di dalam terminalnya
+
+'''bash
+gcc .\src\main.c -o .\absensi.exe
+'''
 
 ## Cara Menjalankan
+Setelah proses kompilasi selesai dan berhasil, ketikkan perintah dibawah ini
+'''bash
+.\absensi.exe
+'''
 
 ## Contoh Penggunaan
 '''text

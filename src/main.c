@@ -175,6 +175,7 @@ int main(){
    printf ("5. Cari mahasiswa\n");
    printf ("6. Urutkan Mahasiswa berdasarkan NIM\n");
    printf ("7. Keluar\n");
+   printf ("Masukkan pilihan: ");
    scanf ("%d", &pilihan);
    
    switch (pilihan){
