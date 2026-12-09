@@ -220,7 +220,7 @@ Program selesai
 * [Pernyataan Penggunaan AI](docs/penggunaan-ai.md)
 
 ## Link Video Presentasi
-* [Video diupload di Instagram]()
+* [Video diupload di Instagram](https://www.instagram.com/reel/DgvGhTCBluI/?evlk=cTQydm1obmRxNTA3)
 
 ## Keterbatasan Program
 - Program ini tidak menyediakan fitur menghapus dan merubah data kehadiran atau data mahasiswa
